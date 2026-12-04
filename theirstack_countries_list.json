@@ -1,0 +1,1932 @@
+[
+  {
+    "id": 1814991,
+    "name": "People’s Republic of China",
+    "admin1_name": null,
+    "country_code": "CN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "China",
+    "country_name": "China"
+  },
+  {
+    "id": 1269750,
+    "name": "Republic of India",
+    "admin1_name": null,
+    "country_code": "IN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "India",
+    "country_name": "India"
+  },
+  {
+    "id": 6252001,
+    "name": "United States",
+    "admin1_name": null,
+    "country_code": "US",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "United States",
+    "country_name": "United States"
+  },
+  {
+    "id": 1643084,
+    "name": "Republic of Indonesia",
+    "admin1_name": null,
+    "country_code": "ID",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Indonesia",
+    "country_name": "Indonesia"
+  },
+  {
+    "id": 1168579,
+    "name": "Islamic Republic of Pakistan",
+    "admin1_name": null,
+    "country_code": "PK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Pakistan",
+    "country_name": "Pakistan"
+  },
+  {
+    "id": 3469034,
+    "name": "Federative Republic of Brazil",
+    "admin1_name": null,
+    "country_code": "BR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Brazil",
+    "country_name": "Brazil"
+  },
+  {
+    "id": 2328926,
+    "name": "Federal Republic of Nigeria",
+    "admin1_name": null,
+    "country_code": "NG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Nigeria",
+    "country_name": "Nigeria"
+  },
+  {
+    "id": 1210997,
+    "name": "Bangladesh",
+    "admin1_name": null,
+    "country_code": "BD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bangladesh",
+    "country_name": "Bangladesh"
+  },
+  {
+    "id": 2017370,
+    "name": "Russian Federation",
+    "admin1_name": null,
+    "country_code": "RU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Russia",
+    "country_name": "Russia"
+  },
+  {
+    "id": 1861060,
+    "name": "Japan",
+    "admin1_name": null,
+    "country_code": "JP",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Japan",
+    "country_name": "Japan"
+  },
+  {
+    "id": 3996063,
+    "name": "Mexico",
+    "admin1_name": null,
+    "country_code": "MX",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mexico",
+    "country_name": "Mexico"
+  },
+  {
+    "id": 337996,
+    "name": "Federal Democratic Republic of Ethiopia",
+    "admin1_name": null,
+    "country_code": "ET",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ethiopia",
+    "country_name": "Ethiopia"
+  },
+  {
+    "id": 1694008,
+    "name": "Republic of the Philippines",
+    "admin1_name": "National Capital Region",
+    "country_code": "PH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "National Capital Region, Philippines",
+    "country_name": "Philippines"
+  },
+  {
+    "id": 357994,
+    "name": "Arab Republic of Egypt",
+    "admin1_name": null,
+    "country_code": "EG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Egypt",
+    "country_name": "Egypt"
+  },
+  {
+    "id": 1562822,
+    "name": "Socialist Republic of Vietnam",
+    "admin1_name": null,
+    "country_code": "VN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Vietnam",
+    "country_name": "Vietnam"
+  },
+  {
+    "id": 203312,
+    "name": "Democratic Republic of the Congo",
+    "admin1_name": null,
+    "country_code": "CD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Democratic Republic of the Congo",
+    "country_name": "Democratic Republic of the Congo"
+  },
+  {
+    "id": 2921044,
+    "name": "Federal Republic of Germany",
+    "admin1_name": null,
+    "country_code": "DE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Germany",
+    "country_name": "Germany"
+  },
+  {
+    "id": 298795,
+    "name": "Republic of Turkey",
+    "admin1_name": null,
+    "country_code": "TR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Turkey",
+    "country_name": "Turkey"
+  },
+  {
+    "id": 130758,
+    "name": "Islamic Republic of Iran",
+    "admin1_name": null,
+    "country_code": "IR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Iran",
+    "country_name": "Iran"
+  },
+  {
+    "id": 1605651,
+    "name": "Kingdom of Thailand",
+    "admin1_name": null,
+    "country_code": "TH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Thailand",
+    "country_name": "Thailand"
+  },
+  {
+    "id": 3017382,
+    "name": "Republic of France",
+    "admin1_name": null,
+    "country_code": "FR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "France",
+    "country_name": "France"
+  },
+  {
+    "id": 2635167,
+    "name": "United Kingdom of Great Britain and Northern Ireland",
+    "admin1_name": null,
+    "country_code": "GB",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "United Kingdom",
+    "country_name": "United Kingdom"
+  },
+  {
+    "id": 3175395,
+    "name": "Italian Republic",
+    "admin1_name": null,
+    "country_code": "IT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Italy",
+    "country_name": "Italy"
+  },
+  {
+    "id": 953987,
+    "name": "South Africa",
+    "admin1_name": null,
+    "country_code": "ZA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "South Africa",
+    "country_name": "South Africa"
+  },
+  {
+    "id": 149590,
+    "name": "United Republic of Tanzania",
+    "admin1_name": null,
+    "country_code": "TZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Tanzania",
+    "country_name": "Tanzania"
+  },
+  {
+    "id": 1327865,
+    "name": "Union of Burma",
+    "admin1_name": null,
+    "country_code": "MM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Myanmar",
+    "country_name": "Myanmar"
+  },
+  {
+    "id": 1835841,
+    "name": "Republic of Korea",
+    "admin1_name": null,
+    "country_code": "KR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "South Korea",
+    "country_name": "South Korea"
+  },
+  {
+    "id": 192950,
+    "name": "Republic of Kenya",
+    "admin1_name": null,
+    "country_code": "KE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kenya",
+    "country_name": "Kenya"
+  },
+  {
+    "id": 3686110,
+    "name": "Republic of Colombia",
+    "admin1_name": null,
+    "country_code": "CO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Colombia",
+    "country_name": "Colombia"
+  },
+  {
+    "id": 2510769,
+    "name": "Kingdom of Spain",
+    "admin1_name": null,
+    "country_code": "ES",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Spain",
+    "country_name": "Spain"
+  },
+  {
+    "id": 3865483,
+    "name": "Argentine Republic",
+    "admin1_name": null,
+    "country_code": "AR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Argentina",
+    "country_name": "Argentina"
+  },
+  {
+    "id": 226074,
+    "name": "Republic of Uganda",
+    "admin1_name": null,
+    "country_code": "UG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Uganda",
+    "country_name": "Uganda"
+  },
+  {
+    "id": 2589581,
+    "name": "People's Democratic Republic of Algeria",
+    "admin1_name": null,
+    "country_code": "DZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Algeria",
+    "country_name": "Algeria"
+  },
+  {
+    "id": 366755,
+    "name": "Republic of the Sudan",
+    "admin1_name": null,
+    "country_code": "SD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Sudan",
+    "country_name": "Sudan"
+  },
+  {
+    "id": 690791,
+    "name": "Ukraine",
+    "admin1_name": null,
+    "country_code": "UA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ukraine",
+    "country_name": "Ukraine"
+  },
+  {
+    "id": 99237,
+    "name": "Republic of Iraq",
+    "admin1_name": null,
+    "country_code": "IQ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Iraq",
+    "country_name": "Iraq"
+  },
+  {
+    "id": 798544,
+    "name": "Republic of Poland",
+    "admin1_name": null,
+    "country_code": "PL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Poland",
+    "country_name": "Poland"
+  },
+  {
+    "id": 1149361,
+    "name": "Islamic Republic of Afghanistan",
+    "admin1_name": null,
+    "country_code": "AF",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Afghanistan",
+    "country_name": "Afghanistan"
+  },
+  {
+    "id": 6251999,
+    "name": "Canada",
+    "admin1_name": null,
+    "country_code": "CA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Canada",
+    "country_name": "Canada"
+  },
+  {
+    "id": 2542007,
+    "name": "Kingdom of Morocco",
+    "admin1_name": null,
+    "country_code": "MA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Morocco",
+    "country_name": "Morocco"
+  },
+  {
+    "id": 102358,
+    "name": "Kingdom of Saudi Arabia",
+    "admin1_name": null,
+    "country_code": "SA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Saudi Arabia",
+    "country_name": "Saudi Arabia"
+  },
+  {
+    "id": 1512440,
+    "name": "Republic of Uzbekistan",
+    "admin1_name": null,
+    "country_code": "UZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Uzbekistan",
+    "country_name": "Uzbekistan"
+  },
+  {
+    "id": 3932488,
+    "name": "Republic of Peru",
+    "admin1_name": null,
+    "country_code": "PE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Peru",
+    "country_name": "Peru"
+  },
+  {
+    "id": 1733045,
+    "name": "Malaysia",
+    "admin1_name": null,
+    "country_code": "MY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Malaysia",
+    "country_name": "Malaysia"
+  },
+  {
+    "id": 3351879,
+    "name": "Republic of Angola",
+    "admin1_name": null,
+    "country_code": "AO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Angola",
+    "country_name": "Angola"
+  },
+  {
+    "id": 2300660,
+    "name": "Republic of Ghana",
+    "admin1_name": null,
+    "country_code": "GH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ghana",
+    "country_name": "Ghana"
+  },
+  {
+    "id": 1036973,
+    "name": "Republic of Mozambique",
+    "admin1_name": null,
+    "country_code": "MZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mozambique",
+    "country_name": "Mozambique"
+  },
+  {
+    "id": 3625428,
+    "name": "Bolivarian Republic of Venezuela",
+    "admin1_name": null,
+    "country_code": "VE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Venezuela",
+    "country_name": "Venezuela"
+  },
+  {
+    "id": 69543,
+    "name": "Republic of Yemen",
+    "admin1_name": null,
+    "country_code": "YE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Yemen",
+    "country_name": "Yemen"
+  },
+  {
+    "id": 1282988,
+    "name": "Nepal",
+    "admin1_name": null,
+    "country_code": "NP",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Nepal",
+    "country_name": "Nepal"
+  },
+  {
+    "id": 1062947,
+    "name": "Republic of Madagascar",
+    "admin1_name": null,
+    "country_code": "MG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Madagascar",
+    "country_name": "Madagascar"
+  },
+  {
+    "id": 1873107,
+    "name": "Democratic People’s Republic of Korea",
+    "admin1_name": null,
+    "country_code": "KP",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "South Korea",
+    "country_name": "South Korea"
+  },
+  {
+    "id": 2233387,
+    "name": "Republic of Cameroon",
+    "admin1_name": null,
+    "country_code": "CM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Cameroon",
+    "country_name": "Cameroon"
+  },
+  {
+    "id": 2287781,
+    "name": "Republic of Côte d’Ivoire",
+    "admin1_name": null,
+    "country_code": "CI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Côte d'Ivoire",
+    "country_name": "Côte d'Ivoire"
+  },
+  {
+    "id": 2077456,
+    "name": "Commonwealth of Australia",
+    "admin1_name": null,
+    "country_code": "AU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Australia",
+    "country_name": "Australia"
+  },
+  {
+    "id": 1668284,
+    "name": "Taiwan",
+    "admin1_name": null,
+    "country_code": "TW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Taiwan",
+    "country_name": "Taiwan"
+  },
+  {
+    "id": 2440476,
+    "name": "Republic of Niger",
+    "admin1_name": null,
+    "country_code": "NE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Niger",
+    "country_name": "Niger"
+  },
+  {
+    "id": 1227603,
+    "name": "Democratic Socialist Republic of Sri Lanka",
+    "admin1_name": null,
+    "country_code": "LK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Sri Lanka",
+    "country_name": "Sri Lanka"
+  },
+  {
+    "id": 2361809,
+    "name": "Burkina Faso",
+    "admin1_name": null,
+    "country_code": "BF",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Burkina Faso",
+    "country_name": "Burkina Faso"
+  },
+  {
+    "id": 798549,
+    "name": "România",
+    "admin1_name": null,
+    "country_code": "RO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Romania",
+    "country_name": "Romania"
+  },
+  {
+    "id": 2453866,
+    "name": "Republic of Mali",
+    "admin1_name": null,
+    "country_code": "ML",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mali",
+    "country_name": "Mali"
+  },
+  {
+    "id": 3895114,
+    "name": "Republic of Chile",
+    "admin1_name": null,
+    "country_code": "CL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Chile",
+    "country_name": "Chile"
+  },
+  {
+    "id": 1522867,
+    "name": "Republic of Kazakhstan",
+    "admin1_name": null,
+    "country_code": "KZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kazakhstan",
+    "country_name": "Kazakhstan"
+  },
+  {
+    "id": 927384,
+    "name": "Republic of Malawi",
+    "admin1_name": null,
+    "country_code": "MW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Malawi",
+    "country_name": "Malawi"
+  },
+  {
+    "id": 895949,
+    "name": "Republic of Zambia",
+    "admin1_name": null,
+    "country_code": "ZM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Zambia",
+    "country_name": "Zambia"
+  },
+  {
+    "id": 3595528,
+    "name": "Republic of Guatemala",
+    "admin1_name": null,
+    "country_code": "GT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Guatemala",
+    "country_name": "Guatemala"
+  },
+  {
+    "id": 2750405,
+    "name": "The Netherlands",
+    "admin1_name": null,
+    "country_code": "NL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Netherlands",
+    "country_name": "Netherlands"
+  },
+  {
+    "id": 3658394,
+    "name": "Republic of Ecuador",
+    "admin1_name": null,
+    "country_code": "EC",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ecuador",
+    "country_name": "Ecuador"
+  },
+  {
+    "id": 163843,
+    "name": "Syrian Arab Republic",
+    "admin1_name": null,
+    "country_code": "SY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Syrian Arab Republic",
+    "country_name": ""
+  },
+  {
+    "id": 878675,
+    "name": "Republic of Zimbabwe",
+    "admin1_name": null,
+    "country_code": "ZW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Zimbabwe",
+    "country_name": "Zimbabwe"
+  },
+  {
+    "id": 1831722,
+    "name": "Kingdom of Cambodia",
+    "admin1_name": null,
+    "country_code": "KH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Cambodia",
+    "country_name": "Cambodia"
+  },
+  {
+    "id": 2245662,
+    "name": "Republic of Senegal",
+    "admin1_name": null,
+    "country_code": "SN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Senegal",
+    "country_name": "Senegal"
+  },
+  {
+    "id": 2434508,
+    "name": "Republic of Chad",
+    "admin1_name": null,
+    "country_code": "TD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Chad",
+    "country_name": "Chad"
+  },
+  {
+    "id": 51537,
+    "name": "Somalia",
+    "admin1_name": null,
+    "country_code": "SO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Somalia",
+    "country_name": "Somalia"
+  },
+  {
+    "id": 2420477,
+    "name": "Republic of Guinea",
+    "admin1_name": null,
+    "country_code": "GN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Guinea",
+    "country_name": "Guinea"
+  },
+  {
+    "id": 49518,
+    "name": "Republic of Rwanda",
+    "admin1_name": null,
+    "country_code": "RW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Rwanda",
+    "country_name": "Rwanda"
+  },
+  {
+    "id": 2464461,
+    "name": "Republic of Tunisia",
+    "admin1_name": null,
+    "country_code": "TN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Tunisia",
+    "country_name": "Tunisia"
+  },
+  {
+    "id": 2395170,
+    "name": "Republic of Benin",
+    "admin1_name": null,
+    "country_code": "BJ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Benin",
+    "country_name": "Benin"
+  },
+  {
+    "id": 2802361,
+    "name": "Kingdom of Belgium",
+    "admin1_name": null,
+    "country_code": "BE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Belgium",
+    "country_name": "Belgium"
+  },
+  {
+    "id": 3923057,
+    "name": "Plurinational State of Bolivia",
+    "admin1_name": null,
+    "country_code": "BO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bolivia",
+    "country_name": "Bolivia"
+  },
+  {
+    "id": 3562981,
+    "name": "Republic of Cuba",
+    "admin1_name": null,
+    "country_code": "CU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Cuba",
+    "country_name": "Cuba"
+  },
+  {
+    "id": 433561,
+    "name": "Republic of Burundi",
+    "admin1_name": null,
+    "country_code": "BI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Burundi",
+    "country_name": "Burundi"
+  },
+  {
+    "id": 3723988,
+    "name": "Republic of Haiti",
+    "admin1_name": null,
+    "country_code": "HT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Haiti",
+    "country_name": "Haiti"
+  },
+  {
+    "id": 390903,
+    "name": "Hellenic Republic",
+    "admin1_name": null,
+    "country_code": "GR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Greece",
+    "country_name": "Greece"
+  },
+  {
+    "id": 3508796,
+    "name": "Dominican Republic",
+    "admin1_name": null,
+    "country_code": "DO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Dominican Republic",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "id": 3077311,
+    "name": "Czechia",
+    "admin1_name": null,
+    "country_code": "CZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Czech Republic",
+    "country_name": "Czech Republic"
+  },
+  {
+    "id": 2264397,
+    "name": "Portuguese Republic",
+    "admin1_name": null,
+    "country_code": "PT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Portugal",
+    "country_name": "Portugal"
+  },
+  {
+    "id": 587116,
+    "name": "Republic of Azerbaijan",
+    "admin1_name": null,
+    "country_code": "AZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Azerbaijan",
+    "country_name": "Azerbaijan"
+  },
+  {
+    "id": 2661886,
+    "name": "Kingdom of Sweden",
+    "admin1_name": null,
+    "country_code": "SE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Sweden",
+    "country_name": "Sweden"
+  },
+  {
+    "id": 248816,
+    "name": "Hashemite Kingdom of Jordan",
+    "admin1_name": null,
+    "country_code": "JO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Jordan",
+    "country_name": "Jordan"
+  },
+  {
+    "id": 719819,
+    "name": "Hungary",
+    "admin1_name": null,
+    "country_code": "HU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Hungary",
+    "country_name": "Hungary"
+  },
+  {
+    "id": 290557,
+    "name": "United Arab Emirates",
+    "admin1_name": null,
+    "country_code": "AE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "United Arab Emirates",
+    "country_name": "United Arab Emirates"
+  },
+  {
+    "id": 3608932,
+    "name": "Republic of Honduras",
+    "admin1_name": null,
+    "country_code": "HN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Honduras",
+    "country_name": "Honduras"
+  },
+  {
+    "id": 630336,
+    "name": "Republic of Belarus",
+    "admin1_name": null,
+    "country_code": "BY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Belarus",
+    "country_name": "Belarus"
+  },
+  {
+    "id": 1220409,
+    "name": "Republic of Tajikistan",
+    "admin1_name": null,
+    "country_code": "TJ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Tajikistan",
+    "country_name": "Tajikistan"
+  },
+  {
+    "id": 294640,
+    "name": "State of Israel",
+    "admin1_name": null,
+    "country_code": "IL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Israel",
+    "country_name": "Israel"
+  },
+  {
+    "id": 2782113,
+    "name": "Republic of Austria",
+    "admin1_name": null,
+    "country_code": "AT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Austria",
+    "country_name": "Austria"
+  },
+  {
+    "id": 2088628,
+    "name": "Independent State of Papua New Guinea",
+    "admin1_name": null,
+    "country_code": "PG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Papua New Guinea",
+    "country_name": "Papua New Guinea"
+  },
+  {
+    "id": 2658434,
+    "name": "Switzerland",
+    "admin1_name": null,
+    "country_code": "CH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Switzerland",
+    "country_name": "Switzerland"
+  },
+  {
+    "id": 7909807,
+    "name": "South Sudan",
+    "admin1_name": null,
+    "country_code": "SS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "South Sudan",
+    "country_name": "South Sudan"
+  },
+  {
+    "id": 2363686,
+    "name": "Togolese Republic",
+    "admin1_name": null,
+    "country_code": "TG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Togo",
+    "country_name": "Togo"
+  },
+  {
+    "id": 2403846,
+    "name": "Republic of Sierra Leone",
+    "admin1_name": null,
+    "country_code": "SL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Sierra Leone",
+    "country_name": "Sierra Leone"
+  },
+  {
+    "id": 1655842,
+    "name": "Lao People’s Democratic Republic",
+    "admin1_name": null,
+    "country_code": "LA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Lao People's Democratic Republic",
+    "country_name": "Lao People's Democratic Republic"
+  },
+  {
+    "id": 732800,
+    "name": "Republic of Bulgaria",
+    "admin1_name": null,
+    "country_code": "BG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bulgaria",
+    "country_name": "Bulgaria"
+  },
+  {
+    "id": 6290252,
+    "name": "Serbia",
+    "admin1_name": null,
+    "country_code": "RS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Serbia",
+    "country_name": "Serbia"
+  },
+  {
+    "id": 3437598,
+    "name": "Republic of Paraguay",
+    "admin1_name": null,
+    "country_code": "PY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Paraguay",
+    "country_name": "Paraguay"
+  },
+  {
+    "id": 272103,
+    "name": "Lebanon",
+    "admin1_name": null,
+    "country_code": "LB",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Lebanon",
+    "country_name": "Lebanon"
+  },
+  {
+    "id": 2215636,
+    "name": "Libya",
+    "admin1_name": null,
+    "country_code": "LY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Libya",
+    "country_name": ""
+  },
+  {
+    "id": 3617476,
+    "name": "Republic of Nicaragua",
+    "admin1_name": null,
+    "country_code": "NI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Nicaragua",
+    "country_name": "Nicaragua"
+  },
+  {
+    "id": 3585968,
+    "name": "Republic of El Salvador",
+    "admin1_name": null,
+    "country_code": "SV",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "El Salvador",
+    "country_name": "El Salvador"
+  },
+  {
+    "id": 1527747,
+    "name": "Kyrgyz Republic",
+    "admin1_name": null,
+    "country_code": "KG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kyrgyz",
+    "country_name": "Kyrgyz"
+  },
+  {
+    "id": 338010,
+    "name": "State of Eritrea",
+    "admin1_name": null,
+    "country_code": "ER",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Eritrea",
+    "country_name": "Eritrea"
+  },
+  {
+    "id": 1218197,
+    "name": "Turkmenistan",
+    "admin1_name": null,
+    "country_code": "TM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Turkmenistan",
+    "country_name": "Turkmenistan"
+  },
+  {
+    "id": 2623032,
+    "name": "Kingdom of Denmark",
+    "admin1_name": null,
+    "country_code": "DK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Denmark",
+    "country_name": "Denmark"
+  },
+  {
+    "id": 1880251,
+    "name": "Republic of Singapore",
+    "admin1_name": null,
+    "country_code": "SG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Singapore",
+    "country_name": "Singapore"
+  },
+  {
+    "id": 660013,
+    "name": "Republic of Finland",
+    "admin1_name": "Ahvenanmaa [Finnish] / Åland [Swedish]",
+    "country_code": "FI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ahvenanmaa [Finnish] / Åland [Swedish], Finland",
+    "country_name": "Finland"
+  },
+  {
+    "id": 3057568,
+    "name": "Slovak Republic",
+    "admin1_name": null,
+    "country_code": "SK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Slovakia",
+    "country_name": "Slovakia"
+  },
+  {
+    "id": 3144096,
+    "name": "Kingdom of Norway",
+    "admin1_name": null,
+    "country_code": "NO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Norway",
+    "country_name": "Norway"
+  },
+  {
+    "id": 2260494,
+    "name": "Republic of the Congo",
+    "admin1_name": null,
+    "country_code": "CG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Democratic Republic of the Congo",
+    "country_name": "Democratic Republic of the Congo"
+  },
+  {
+    "id": 3624060,
+    "name": "Republic of Costa Rica",
+    "admin1_name": null,
+    "country_code": "CR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Costa Rica",
+    "country_name": "Costa Rica"
+  },
+  {
+    "id": 2186224,
+    "name": "New Zealand",
+    "admin1_name": null,
+    "country_code": "NZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "New Zealand",
+    "country_name": "New Zealand"
+  },
+  {
+    "id": 2963597,
+    "name": "Ireland",
+    "admin1_name": null,
+    "country_code": "IE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Ireland",
+    "country_name": "Ireland"
+  },
+  {
+    "id": 286963,
+    "name": "Sultanate of Oman",
+    "admin1_name": null,
+    "country_code": "OM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Oman",
+    "country_name": "Oman"
+  },
+  {
+    "id": 2275384,
+    "name": "Republic of Liberia",
+    "admin1_name": null,
+    "country_code": "LR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Liberia",
+    "country_name": "Liberia"
+  },
+  {
+    "id": 239880,
+    "name": "Central African Republic",
+    "admin1_name": null,
+    "country_code": "CF",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Central African Republic",
+    "country_name": "Central African Republic"
+  },
+  {
+    "id": 2378080,
+    "name": "Islamic Republic of Mauritania",
+    "admin1_name": null,
+    "country_code": "MR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mauritania",
+    "country_name": "Mauritania"
+  },
+  {
+    "id": 3703430,
+    "name": "Republic of Panama",
+    "admin1_name": null,
+    "country_code": "PA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Panama",
+    "country_name": "Panama"
+  },
+  {
+    "id": 285570,
+    "name": "State of Kuwait",
+    "admin1_name": null,
+    "country_code": "KW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kuwait",
+    "country_name": "Kuwait"
+  },
+  {
+    "id": 3202326,
+    "name": "Republic of Croatia",
+    "admin1_name": null,
+    "country_code": "HR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Croatia",
+    "country_name": "Croatia"
+  },
+  {
+    "id": 614540,
+    "name": "Georgia",
+    "admin1_name": null,
+    "country_code": "GE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Georgia",
+    "country_name": "Georgia"
+  },
+  {
+    "id": 617790,
+    "name": "Republic of Moldova",
+    "admin1_name": null,
+    "country_code": "MD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Moldova",
+    "country_name": "Moldova"
+  },
+  {
+    "id": 3439705,
+    "name": "Oriental Republic of Uruguay",
+    "admin1_name": null,
+    "country_code": "UY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Uruguay",
+    "country_name": "Uruguay"
+  },
+  {
+    "id": 3277605,
+    "name": "Bosnia and Herzegovina",
+    "admin1_name": null,
+    "country_code": "BA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bosnia and Herzegovina",
+    "country_name": "Bosnia and Herzegovina"
+  },
+  {
+    "id": 2029969,
+    "name": "Mongolia",
+    "admin1_name": null,
+    "country_code": "MN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mongolia",
+    "country_name": "Mongolia"
+  },
+  {
+    "id": 174982,
+    "name": "Republic of Armenia",
+    "admin1_name": null,
+    "country_code": "AM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Armenia",
+    "country_name": "Armenia"
+  },
+  {
+    "id": 3489940,
+    "name": "Jamaica",
+    "admin1_name": null,
+    "country_code": "JM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Jamaica",
+    "country_name": "Jamaica"
+  },
+  {
+    "id": 783754,
+    "name": "Republic of Albania",
+    "admin1_name": null,
+    "country_code": "AL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Albania",
+    "country_name": "Albania"
+  },
+  {
+    "id": 597427,
+    "name": "Republic of Lithuania",
+    "admin1_name": null,
+    "country_code": "LT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Lithuania",
+    "country_name": "Lithuania"
+  },
+  {
+    "id": 289688,
+    "name": "State of Qatar",
+    "admin1_name": null,
+    "country_code": "QA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Qatar",
+    "country_name": "Qatar"
+  },
+  {
+    "id": 3355338,
+    "name": "Republic of Namibia",
+    "admin1_name": null,
+    "country_code": "NA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Namibia",
+    "country_name": "Namibia"
+  },
+  {
+    "id": 2413451,
+    "name": "Gambia",
+    "admin1_name": null,
+    "country_code": "GM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "The Gambia",
+    "country_name": "The Gambia"
+  },
+  {
+    "id": 933860,
+    "name": "Republic of Botswana",
+    "admin1_name": null,
+    "country_code": "BW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Botswana",
+    "country_name": "Botswana"
+  },
+  {
+    "id": 2400553,
+    "name": "Gabonese Republic",
+    "admin1_name": null,
+    "country_code": "GA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Gabon",
+    "country_name": "Gabon"
+  },
+  {
+    "id": 932692,
+    "name": "Kingdom of Lesotho",
+    "admin1_name": null,
+    "country_code": "LS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Lesotho",
+    "country_name": "Lesotho"
+  },
+  {
+    "id": 718075,
+    "name": "North Macedonia",
+    "admin1_name": null,
+    "country_code": "MK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Macedonia",
+    "country_name": "Macedonia"
+  },
+  {
+    "id": 3190538,
+    "name": "Republic of Slovenia",
+    "admin1_name": null,
+    "country_code": "SI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Slovenia",
+    "country_name": "Slovenia"
+  },
+  {
+    "id": 458258,
+    "name": "Republic of Latvia",
+    "admin1_name": null,
+    "country_code": "LV",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Latvia",
+    "country_name": "Latvia"
+  },
+  {
+    "id": 2372248,
+    "name": "Republic of Guinea-Bissau",
+    "admin1_name": null,
+    "country_code": "GW",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Guinea-Bissau",
+    "country_name": "Guinea-Bissau"
+  },
+  {
+    "id": 831053,
+    "name": "Republic of Kosovo",
+    "admin1_name": null,
+    "country_code": "XK",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kosovo",
+    "country_name": "Kosovo"
+  },
+  {
+    "id": 290291,
+    "name": "Kingdom of Bahrain",
+    "admin1_name": null,
+    "country_code": "BH",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bahrain",
+    "country_name": "Bahrain"
+  },
+  {
+    "id": 3573591,
+    "name": "Republic of Trinidad and Tobago",
+    "admin1_name": null,
+    "country_code": "TT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Trinidad and Tobago",
+    "country_name": "Trinidad and Tobago"
+  },
+  {
+    "id": 453733,
+    "name": "Republic of Estonia",
+    "admin1_name": null,
+    "country_code": "EE",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Estonia",
+    "country_name": "Estonia"
+  },
+  {
+    "id": 2309096,
+    "name": "Republic of Equatorial Guinea",
+    "admin1_name": null,
+    "country_code": "GQ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Equatorial Guinea",
+    "country_name": "Equatorial Guinea"
+  },
+  {
+    "id": 1966436,
+    "name": "Democratic Republic of Timor-Leste",
+    "admin1_name": null,
+    "country_code": "TL",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Timor-Leste",
+    "country_name": "Timor-Leste"
+  },
+  {
+    "id": 934292,
+    "name": "Republic of Mauritius",
+    "admin1_name": null,
+    "country_code": "MU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Mauritius",
+    "country_name": "Mauritius"
+  },
+  {
+    "id": 146669,
+    "name": "Republic of Cyprus",
+    "admin1_name": null,
+    "country_code": "CY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Cyprus",
+    "country_name": "Cyprus"
+  },
+  {
+    "id": 934841,
+    "name": "Eswatini",
+    "admin1_name": null,
+    "country_code": "SZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Eswatini",
+    "country_name": "Eswatini"
+  },
+  {
+    "id": 223816,
+    "name": "Republic of Djibouti",
+    "admin1_name": null,
+    "country_code": "DJ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Djibouti",
+    "country_name": "Djibouti"
+  },
+  {
+    "id": 2205218,
+    "name": "Viti",
+    "admin1_name": null,
+    "country_code": "FJ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Fiji",
+    "country_name": "Fiji"
+  },
+  {
+    "id": 921929,
+    "name": "Union of the Comoros",
+    "admin1_name": null,
+    "country_code": "KM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Comoros",
+    "country_name": "Comoros"
+  },
+  {
+    "id": 3378535,
+    "name": "Co-operative Republic of Guyana",
+    "admin1_name": null,
+    "country_code": "GY",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Guyana",
+    "country_name": "Guyana"
+  },
+  {
+    "id": 1252634,
+    "name": "Kingdom of Bhutan",
+    "admin1_name": null,
+    "country_code": "BT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Bhutan",
+    "country_name": "Bhutan"
+  },
+  {
+    "id": 2103350,
+    "name": "Solomon Islands",
+    "admin1_name": null,
+    "country_code": "SB",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Solomon Islands",
+    "country_name": "Solomon Islands"
+  },
+  {
+    "id": 3194884,
+    "name": "Montenegro",
+    "admin1_name": null,
+    "country_code": "ME",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Montenegro",
+    "country_name": "Montenegro"
+  },
+  {
+    "id": 2960313,
+    "name": "Grand Duchy of Luxembourg",
+    "admin1_name": null,
+    "country_code": "LU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Luxembourg",
+    "country_name": "Luxembourg"
+  },
+  {
+    "id": 3382998,
+    "name": "Republic of Suriname",
+    "admin1_name": null,
+    "country_code": "SR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Suriname",
+    "country_name": "Suriname"
+  },
+  {
+    "id": 3374766,
+    "name": "Republic of Cabo Verde",
+    "admin1_name": null,
+    "country_code": "CV",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Cape Verde",
+    "country_name": "Cape Verde"
+  },
+  {
+    "id": 1282028,
+    "name": "Republic of Maldives",
+    "admin1_name": null,
+    "country_code": "MV",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Maldives",
+    "country_name": "Maldives"
+  },
+  {
+    "id": 2562770,
+    "name": "Republic of Malta",
+    "admin1_name": null,
+    "country_code": "MT",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Malta",
+    "country_name": "Malta"
+  },
+  {
+    "id": 1820814,
+    "name": "Brunei Darussalam",
+    "admin1_name": null,
+    "country_code": "BN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Brunei",
+    "country_name": "Brunei"
+  },
+  {
+    "id": 3572887,
+    "name": "Commonwealth of The Bahamas",
+    "admin1_name": null,
+    "country_code": "BS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "The Bahamas",
+    "country_name": "The Bahamas"
+  },
+  {
+    "id": 3582678,
+    "name": "Belize",
+    "admin1_name": null,
+    "country_code": "BZ",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Belize",
+    "country_name": "Belize"
+  },
+  {
+    "id": 2629691,
+    "name": "Iceland",
+    "admin1_name": null,
+    "country_code": "IS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Iceland",
+    "country_name": "Iceland"
+  },
+  {
+    "id": 2134431,
+    "name": "Republic of Vanuatu",
+    "admin1_name": null,
+    "country_code": "VU",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Vanuatu",
+    "country_name": "Vanuatu"
+  },
+  {
+    "id": 3374084,
+    "name": "Barbados",
+    "admin1_name": null,
+    "country_code": "BB",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Barbados",
+    "country_name": "Barbados"
+  },
+  {
+    "id": 2410758,
+    "name": "Sao Tome and Principe",
+    "admin1_name": null,
+    "country_code": "ST",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "São Tomé and Príncipe",
+    "country_name": "São Tomé and Príncipe"
+  },
+  {
+    "id": 4034894,
+    "name": "Independent State of Samoa",
+    "admin1_name": null,
+    "country_code": "WS",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Samoa",
+    "country_name": "Samoa"
+  },
+  {
+    "id": 3576468,
+    "name": "Saint Lucia",
+    "admin1_name": null,
+    "country_code": "LC",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Saint Lucia",
+    "country_name": "Saint Lucia"
+  },
+  {
+    "id": 4030945,
+    "name": "Republic of Kiribati",
+    "admin1_name": null,
+    "country_code": "KI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Kiribati",
+    "country_name": "Kiribati"
+  },
+  {
+    "id": 3580239,
+    "name": "Grenada",
+    "admin1_name": null,
+    "country_code": "GD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Grenada",
+    "country_name": "Grenada"
+  },
+  {
+    "id": 3577815,
+    "name": "Saint Vincent and the Grenadines",
+    "admin1_name": null,
+    "country_code": "VC",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Saint Vincent and the Grenadines",
+    "country_name": "Saint Vincent and the Grenadines"
+  },
+  {
+    "id": 4032283,
+    "name": "Kingdom of Tonga",
+    "admin1_name": null,
+    "country_code": "TO",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Tonga",
+    "country_name": "Tonga"
+  },
+  {
+    "id": 241170,
+    "name": "Republic of Seychelles",
+    "admin1_name": null,
+    "country_code": "SC",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Seychelles",
+    "country_name": "Seychelles"
+  },
+  {
+    "id": 3576396,
+    "name": "Antigua and Barbuda",
+    "admin1_name": null,
+    "country_code": "AG",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Antigua and Barbuda",
+    "country_name": "Antigua and Barbuda"
+  },
+  {
+    "id": 3041565,
+    "name": "Principality of Andorra",
+    "admin1_name": null,
+    "country_code": "AD",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Andorra",
+    "country_name": "Andorra"
+  },
+  {
+    "id": 3575830,
+    "name": "Dominica",
+    "admin1_name": null,
+    "country_code": "DM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Dominica",
+    "country_name": "Dominica"
+  },
+  {
+    "id": 3575174,
+    "name": "Federation of Saint Kitts and Nevis",
+    "admin1_name": null,
+    "country_code": "KN",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Saint Kitts and Nevis",
+    "country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "id": 2993457,
+    "name": "Principality of Monaco",
+    "admin1_name": null,
+    "country_code": "MC",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Monaco",
+    "country_name": "Monaco"
+  },
+  {
+    "id": 3042058,
+    "name": "Principality of Liechtenstein",
+    "admin1_name": null,
+    "country_code": "LI",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Liechtenstein",
+    "country_name": "Liechtenstein"
+  },
+  {
+    "id": 3168068,
+    "name": "Repubblica di San Marino",
+    "admin1_name": null,
+    "country_code": "SM",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "San Marino",
+    "country_name": "San Marino"
+  },
+  {
+    "id": 2110425,
+    "name": "Nauru",
+    "admin1_name": null,
+    "country_code": "NR",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Nauru",
+    "country_name": "Nauru"
+  },
+  {
+    "id": 2110297,
+    "name": "Tuvalu",
+    "admin1_name": null,
+    "country_code": "TV",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Tuvalu",
+    "country_name": "Tuvalu"
+  },
+  {
+    "id": 3164670,
+    "name": "State of the Vatican City",
+    "admin1_name": null,
+    "country_code": "VA",
+    "feature_code": "PCLI",
+    "feature_name": "country",
+    "display_name": "Vatican",
+    "country_name": "Vatican"
+  }
+]
