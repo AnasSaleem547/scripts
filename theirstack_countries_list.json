@@ -1928,5 +1928,65 @@
     "feature_name": "country",
     "display_name": "Vatican",
     "country_name": "Vatican"
+  },
+  {
+    "id": 1819729,
+    "name": "Hong Kong",
+    "admin1_name": null,
+    "country_code": "HK",
+    "feature_code": "PPLC",
+    "feature_name": "city",
+    "display_name": "Hong Kong, Hong Kong SAR",
+    "country_name": "Hong Kong SAR"
+  },
+  {
+    "id": 1821274,
+    "name": "Macau",
+    "admin1_name": null,
+    "country_code": "MO",
+    "feature_code": "PPLC",
+    "feature_name": "city",
+    "display_name": "Macau, Macao SAR",
+    "country_name": "Macao SAR"
+  },
+  {
+    "id": 2080185,
+    "name": "Republic of the Marshall Islands",
+    "admin1_name": null,
+    "country_code": "MH",
+    "feature_code": "PCLF",
+    "feature_name": "country",
+    "display_name": "Marshall Islands",
+    "country_name": "Marshall Islands"
+  },
+  {
+    "id": 6254930,
+    "name": "Palestine",
+    "admin1_name": null,
+    "country_code": "PS",
+    "feature_code": "PCLS",
+    "feature_name": "country",
+    "display_name": "Palestine",
+    "country_name": ""
+  },
+  {
+    "id": 1559582,
+    "name": "Republic of Palau",
+    "admin1_name": null,
+    "country_code": "PW",
+    "feature_code": "PCLF",
+    "feature_name": "country",
+    "display_name": "Palau",
+    "country_name": "Palau"
+  },
+  {
+    "id": 2081918,
+    "name": "Federated States of Micronesia",
+    "admin1_name": null,
+    "country_code": "FM",
+    "feature_code": "PCLF",
+    "feature_name": "country",
+    "display_name": "Federated States of Micronesia",
+    "country_name": "Federated States of Micronesia"
   }
 ]
